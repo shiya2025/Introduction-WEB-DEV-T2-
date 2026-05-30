@@ -1,0 +1,113 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Nunito:wght@400;600&display=swap');
+
+
+body {
+    background-color: #C8D4E5; 
+    font-family: 'Nunito', sans-serif;
+    color: #2C3F70; 
+    line-height: 1.75;
+    max-width: 860px;
+    margin: 40px auto;
+    padding: 0 28px 60px;
+}
+
+
+h1, h2, h3 {
+    font-family: 'Lora', serif;
+    color: #2C3F70;
+    margin-top: 0;
+    margin-bottom: 0.5em;
+}
+
+h1 { font-size: 2.4rem; text-align: center; }
+h2 { font-size: 1.65rem; text-align: center; }
+h3 { font-size: 1.2rem; color: #1e2e56; }
+
+.subsystem-caption {
+    display: block;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #555;
+    font-style: italic;
+    margin-bottom: 2rem;
+}
+
+
+.textbox {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    padding: 24px;
+}
+
+p, li, td {
+    font-size: 1rem;
+    color: #2C3F70;
+}
+
+
+img {
+    display: block;
+    width: 200px;
+    height: 200px;
+    object-fit: cover; 
+    border-radius: 50%;
+}
+
+
+.media-row {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 20px;
+}
+
+.media-row .textbox {
+    flex: 1; 
+    margin-bottom: 0; 
+}
+
+
+ul {
+    padding-left: 1.2rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background-color: #2C3F70;
+    color: #ffffff;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+/* Links */
+a {
+    color: #2C3F70;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 600px) {
+    .media-row {
+        flex-direction: column;
+    }
+    img {
+        margin: 0 auto;
+    }
+}
